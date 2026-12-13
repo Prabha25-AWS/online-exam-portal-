@@ -1,0 +1,14 @@
+
+{
+  "name": "online-exam-portal",
+  "version": "1.0.0",
+  "description": "Online Exam Portal Application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Tests not configured yet\""
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
